@@ -1,0 +1,679 @@
+<html>
+
+<head>
+	<title>First Web Page</title>
+	<link rel="stylesheet" href="style.css">
+	<script>
+
+
+		// Welcome Message
+		alert("Welcome to Academic Results Page");
+
+		// Change heading color automatically
+		let colors = ["red", "blue", "green", "purple", "orange"];
+		let i = 0;
+
+		setInterval(function () {
+			document.querySelector("h1").style.color = colors[i];
+			i = (i + 1) % colors.length;
+		}, 1000);
+
+
+		// Highlight table row on click
+		let rows = document.querySelectorAll("tr");
+
+		rows.forEach(function (row) {
+			row.addEventListener("click", function () {
+				this.style.backgroundColor = "#ffeaa7";
+			});
+		});
+
+
+		// Show CGPA message
+		let cgpa = 7.86;
+
+		if (cgpa >= 8) {
+			console.log("Excellent Performance");
+		}
+		else if (cgpa >= 7) {
+			console.log("Very Good Performance");
+		}
+		else {
+			console.log("Good Performance");
+		}
+
+
+		// Button creation using JavaScript
+		let btn = document.createElement("button");
+
+		btn.innerHTML = "Show CGPA";
+
+		btn.style.padding = "10px";
+		btn.style.margin = "20px";
+		btn.style.background = "purple";
+		btn.style.color = "white";
+		btn.style.border = "none";
+		btn.style.borderRadius = "5px";
+
+		document.body.prepend(btn);
+
+		btn.onclick = function () {
+			alert("Your CGPA is 7.86");
+		}
+
+
+	</script>
+
+</head>
+<center>
+
+	<body>
+
+		<h1><b>ACADEMIC RESULTS</b></h1>
+		<table border="2">
+
+
+			<tr>
+				<th colspan="2">NAME</th>
+				<th colspan="2">ROLL NUMBER</th>
+				<th>COLLEGE CODE</th>
+				<th colspan="2">FATHER NAME</th>
+			</tr>
+			<tr>
+				<td colspan="2">
+					<center>SOULE NEEHARI</center>
+				</td>
+				<td colspan="2">
+					<center>22D01A0501</center>
+				</td>
+				<td>
+					<center>D0</center>
+				</td>
+				<td colspan="2">
+					<center>SOULE RAVI</center>
+				</td>
+			</tr>
+
+
+			<tr>
+				<th colspan="2">COLLEGE NAME</th>
+				<th colspan="5">BRANCH</th>
+			</tr>
+			<tr>
+				<td colspan="2">
+					<center>St.Mary's Group Of Institutions Hyderabad</center>
+				</td>
+				<td colspan="5">
+					<center>Computer Science & Engineering</center>
+				</td>
+			</tr>
+
+			<tr>
+				<th colspan="7">I<sup>st</sup>YEAR</th>
+			</tr>
+			<tr>
+				<th rowspan="2">SEMISTER</th>
+				<th rowspan="2">SUBJECT NAME</th>
+				<th colspan="5">MARKS</th>
+			</tr>
+			<tr>
+				<th>INTERNAL</th>
+				<th>EXTERNAL</th>
+				<th>TOTAL</th>
+				<th>GRADE</th>
+				<th>CREDITS</th>
+			</tr>
+
+			<!---1st semister--->
+
+			<tr>
+				<th rowspan="9">1st semister</th>
+				<th>PROGRAMMING FOR PROBLEM SOLVING</th>
+				<td>32</td>
+				<td>33</td>
+				<td>65</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>MATRICES AND CALCULUS</th>
+				<td>39</td>
+				<td>32</td>
+				<td>71</td>
+				<td>A</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th>ENGINEERING CHEMISTRY</th>
+				<td>37</td>
+				<td>21</td>
+				<td>58</td>
+				<td>B</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th>COMPUTER AIDED ENGINEERING GRAPHICS</th>
+				<td>40</td>
+				<td>30</td>
+				<td>70</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>BASIC ELECTRICAL ENGINEERING</th>
+				<td>37</td>
+				<td>23</td>
+				<td>60</td>
+				<td>B<sup>+</sup></td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>PROGRAMMING FOR PROBLE SOLVING LABORATORY</th>
+				<td>39</td>
+				<td>59</td>
+				<td>98</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>ENGINEERING CHEMISTRY LABORATORY</th>
+				<td>34</td>
+				<td>52</td>
+				<td>86</td>
+				<td>A<sup>+</sup></td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>ELEMENTS OF COMPUTER SCIENCE & ENGINEERING</th>
+				<td>49</td>
+				<td></td>
+				<td>49</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>BASIC ELECTRICAL ENGINEERING LABORATORY</th>
+				<td>31</td>
+				<td>40</td>
+				<td>71</td>
+				<td>A</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>7.60</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+
+			<!---2nd semister--->
+
+
+
+			<tr>
+				<th rowspan="10">2nd semister</th>
+				<th>APPLIED PHYSICS LABORATORY</th>
+				<td>33</td>
+				<td>50</td>
+				<td>83</td>
+				<td>A<sup>+</sup></td>
+				<td>1.5</td>
+			</tr>
+			<tr>
+				<th>ENGINEERING WORKSHOP</th>
+				<td>37</td>
+				<td>57</td>
+				<td>94</td>
+				<td>O</td>
+				<td>2.5</td>
+			</tr>
+			<tr>
+				<th>ENGLISH LANGUAGE AND COMMUNICATION SKILLS LABORATORY</th>
+				<td>40</td>
+				<td>59</td>
+				<td>99</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>IT WORKSHOP</th>
+				<td>40</td>
+				<td>59</td>
+				<td>99</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>PYTHON PROGRAMMING LABORATORY</th>
+				<td>38</td>
+				<td>53</td>
+				<td>91</td>
+				<td>O</td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>ENVIRONMENTAL SCIENCE</th>
+				<td>76</td>
+				<td></td>
+				<td>76</td>
+				<td>A</td>
+				<td>0</td>
+			</tr>
+			<tr>
+				<th>APPLIED PHYSICS</th>
+				<td>39</td>
+				<td>21</td>
+				<td>60</td>
+				<td>B<sup>+</sup></td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th>ELECRONIC BEVICES AND CIRCUITS</th>
+				<td>38</td>
+				<td>38</td>
+				<td>76</td>
+				<td>A</td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>ENGLISH FOR SKILL ENHANCEMENT</th>
+				<td>40</td>
+				<td>46</td>
+				<td>86</td>
+				<td>A<sup>+</sup></td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>ORDINARY DIFFERENTIAL EQUATIONS AND VECTOR CALCULUS</th>
+				<td>40</td>
+				<td>23</td>
+				<td>63</td>
+				<td>B<sup>+</sup></td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>8.43</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+			<!---3rd semister--->
+
+			<tr>
+				<th colspan="7">II<sup>nd</sup>YEAR</th>
+			</tr>
+			<tr>
+				<th rowspan="9">3rd semister</th>
+				<th>DATA STRUCTURES LAB</th>
+				<td>30</td>
+				<td>50</td>
+				<td>80</td>
+				<td>A<sup>+</sup></td>
+				<td>1.5</td>
+			</tr>
+			<tr>
+				<th>DATA VISUALIZATION AND PROGRAMMING POWER BI</th>
+				<td>31</td>
+				<td>52</td>
+				<td>83</td>
+				<td>A<sup>+</sup></td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>OBJECT ORIENTED PROGRAMMING THROUGH JAVA LAB</th>
+				<td>38</td>
+				<td>51</td>
+				<td>89</td>
+				<td>A<sup>+</sup></td>
+				<td>1.5</td>
+			</tr>
+			<tr>
+				<th>GENDER SENSITIZATION LAB</th>
+				<td>81</td>
+				<td></td>
+				<td>81</td>
+				<td>A<sup>+</sup></td>
+				<td>0</td>
+			</tr>
+			<tr>
+				<th>COMPUTER ORGANIZATION AND ARCHITECURE</th>
+				<td>34</td>
+				<td>36</td>
+				<td>70</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>COMPUTER ORIENTED STATISTICAL METHODS</th>
+				<td>33</td>
+				<td>28</td>
+				<td>61</td>
+				<td>B<sup>+</sup></td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th>DATA STRUCTURES</th>
+				<td>40</td>
+				<td>28</td>
+				<td>68</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>DIGITAL ELECTRONICS</th>
+				<td>37</td>
+				<td>27</td>
+				<td>64</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>OBJECT ORIENTED PROGRAMMING THROUGH JAVA</th>
+				<td>38</td>
+				<td>27</td>
+				<td>65</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>7.55</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+			<!---4th semister--->
+
+			<tr>
+				<th rowspan="10">4th semister</th>
+				<th>DATABASE MANAGEMENT SYSTEMS LAB</th>
+				<td>36</td>
+				<td>60</td>
+				<td>96</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>NODE JS & REACT JS & DJANGO</th>
+				<td>36</td>
+				<td>58</td>
+				<td>94</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>OPERATING SYSTEM LAB</th>
+				<td>32</td>
+				<td>55</td>
+				<td>87</td>
+				<td>A<sup>+</sup></td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>CONSTITUTION OF INDIA</th>
+				<td>77</td>
+				<td></td>
+				<td>77</td>
+				<td>A</td>
+				<td>0</td>
+			</tr>
+			<tr>
+				<th>REAL-TIME RESEARCH PROJECT</th>
+				<td>45</td>
+				<td></td>
+				<td>45</td>
+				<td>O</td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>BUSINESS ECONOMICS & FINANCIAL ANALYSIS</th>
+				<td>37</td>
+				<td>34</td>
+				<td>71</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>DATABASE MANAGEMENT SYSTEMS</th>
+				<td>33</td>
+				<td>38</td>
+				<td>71</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>DISCRETE MATHEMATICS</th>
+				<td>39</td>
+				<td>34</td>
+				<td>73</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>OPERATING SYSTEMS</th>
+				<td>31</td>
+				<td>22</td>
+				<td>53</td>
+				<td>B</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>SOFTWARE ENGINEERING</th>
+				<td>25</td>
+				<td>31</td>
+				<td>56</td>
+				<td>B</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>7.85</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+			<!---5th semister--->
+
+			<tr>
+				<th colspan="7">III<sup>rd</sup>YEAR</th>
+			</tr>
+			<tr>
+				<th rowspan="10">5th semister</th>
+				<th>PRINCIPLES OF PROGRAMMING LANGUAGE</th>
+				<td>37</td>
+				<td>40</td>
+				<td>77</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>NATURAL LANGUAGE PROCESSING</th>
+				<td>32</td>
+				<td>47</td>
+				<td>79</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>DEVOPS</th>
+				<td>24</td>
+				<td>34</td>
+				<td>58</td>
+				<td>B</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>DESIGN AND ANALYSIS OF ALGORITHMS</th>
+				<td>37</td>
+				<td>41</td>
+				<td>78</td>
+				<td>A</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<th>COMPUTER NETWORKS</th>
+				<td>23</td>
+				<td>21</td>
+				<td>44</td>
+				<td>C</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>INTELLECTUAL PROPERTY RIGHTS</th>
+				<td>79</td>
+				<td></td>
+				<td>79</td>
+				<td>A</td>
+				<td>0</td>
+			</tr>
+			<tr>
+				<th>UI DESIGN-FLUTTER</th>
+				<td>40</td>
+				<td>60</td>
+				<td>100</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>DEVOPS LAB</th>
+				<td>36</td>
+				<td>60</td>
+				<td>96</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>COMPUTER NETWORKS LAB</th>
+				<td>36</td>
+				<td>56</td>
+				<td>92</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>ADVANCED ENGLISH COMMUNICATION SKILLS LAB</th>
+				<td>37</td>
+				<td>57</td>
+				<td>94</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>7.65</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+			<!---6th semister--->
+
+			<tr>
+				<th rowspan="9">6th semister</th>
+				<th>FUNDAMENTALS OF INTERNET OF THINGS</th>
+				<td>36</td>
+				<td>38</td>
+				<td>74</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>MACHINE LEARNING</th>
+				<td>40</td>
+				<td>38</td>
+				<td>78</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>FULL STACK DEVELOPMENT</th>
+				<td>37</td>
+				<td>21</td>
+				<td>58</td>
+				<td>B</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>FORMAL LANGUAGES AND AUTOMATA THEORY</th>
+				<td>38</td>
+				<td>48</td>
+				<td>86</td>
+				<td>A<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>ARTIFICIAL INTELLIGENCE</th>
+				<td>38</td>
+				<td>31</td>
+				<td>69</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>SKILL DEVELOPMENT COURSE (BIG DATA-SPARK)</th>
+				<td></td>
+				<td>87</td>
+				<td>87</td>
+				<td>A<sup>+</sup></td>
+				<td>2</td>
+			</tr>
+			<tr>
+				<th>FULL STACK DEVELOPMENT LAB</th>
+				<td>35</td>
+				<td>55</td>
+				<td>90</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>MACHINE LEARNING LAB</th>
+				<td>35</td>
+				<td>58</td>
+				<td>93</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>ARTIFICIAL INTELLIGENCE LABORATORY</th>
+				<td>38</td>
+				<td>58</td>
+				<td>96</td>
+				<td>O</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3">
+					<center><b>8.10</b>
+						<center></center>
+				</td>
+			</tr>
+
+
+			<tr>
+				<th colspan="2">Backlogs</th>
+				<td colspan="1">
+					<center>0</center>
+				</td>
+				<th colspan="3">CGPA</th>
+				<td colspan="1">
+					<center>7.86</center>
+				</td>
+			</tr>
+
+		</table>
+</center>
+</body>
+
+</html>
