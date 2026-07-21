@@ -65,14 +65,13 @@ tr th[colspan="7"] {
 }
 
 /* SGPA rows */
-tr:last-child,
 tr th[colspan="4"] {
     background: #6c5ce7;
     color: white;
     font-size: 16px;
 }
 
-/* CGPA row */
+/* Final Summary Row (Backlogs & CGPA) */
 tr:last-child td,
 tr:last-child th {
     background: linear-gradient(to right, #f7971e, #ffd200);

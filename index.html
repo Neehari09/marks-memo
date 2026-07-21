@@ -1,78 +1,20 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-	<title>First Web Page</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Marksheet</title>
 	<link rel="stylesheet" href="style.css">
-	<script>
-
-
-		// Welcome Message
-		alert("Welcome to Academic Results Page");
-
-		// Change heading color automatically
-		let colors = ["red", "blue", "green", "purple", "orange"];
-		let i = 0;
-
-		setInterval(function () {
-			document.querySelector("h1").style.color = colors[i];
-			i = (i + 1) % colors.length;
-		}, 1000);
-
-
-		// Highlight table row on click
-		let rows = document.querySelectorAll("tr");
-
-		rows.forEach(function (row) {
-			row.addEventListener("click", function () {
-				this.style.backgroundColor = "#ffeaa7";
-			});
-		});
-
-
-		// Show CGPA message
-		let cgpa = 7.86;
-
-		if (cgpa >= 8) {
-			console.log("Excellent Performance");
-		}
-		else if (cgpa >= 7) {
-			console.log("Very Good Performance");
-		}
-		else {
-			console.log("Good Performance");
-		}
-
-
-		// Button creation using JavaScript
-		let btn = document.createElement("button");
-
-		btn.innerHTML = "Show CGPA";
-
-		btn.style.padding = "10px";
-		btn.style.margin = "20px";
-		btn.style.background = "purple";
-		btn.style.color = "white";
-		btn.style.border = "none";
-		btn.style.borderRadius = "5px";
-
-		document.body.prepend(btn);
-
-		btn.onclick = function () {
-			alert("Your CGPA is 7.86");
-		}
-
-
-	</script>
-
+	<script src="script.js" defer></script>
 </head>
-<center>
 
-	<body>
-
+<body>
+	<center>
 		<h1><b>ACADEMIC RESULTS</b></h1>
 		<table border="2">
 
-
+			<!-- STUDENT INFORMATION -->
 			<tr>
 				<th colspan="2">NAME</th>
 				<th colspan="2">ROLL NUMBER</th>
@@ -80,39 +22,27 @@
 				<th colspan="2">FATHER NAME</th>
 			</tr>
 			<tr>
-				<td colspan="2">
-					<center>SOULE NEEHARI</center>
-				</td>
-				<td colspan="2">
-					<center>22D01A0501</center>
-				</td>
-				<td>
-					<center>D0</center>
-				</td>
-				<td colspan="2">
-					<center>SOULE RAVI</center>
-				</td>
+				<td colspan="2"><center>SOULE NEEHARI</center></td>
+				<td colspan="2"><center>22D01A05L9</center></td>
+				<td><center>D0</center></td>
+				<td colspan="2"><center>SOULE RAVI</center></td>
 			</tr>
-
 
 			<tr>
 				<th colspan="2">COLLEGE NAME</th>
 				<th colspan="5">BRANCH</th>
 			</tr>
 			<tr>
-				<td colspan="2">
-					<center>St.Mary's Group Of Institutions Hyderabad</center>
-				</td>
-				<td colspan="5">
-					<center>Computer Science & Engineering</center>
-				</td>
+				<td colspan="2"><center>St.Mary's Group Of Institutions Hyderabad</center></td>
+				<td colspan="5"><center>Computer Science & Engineering</center></td>
 			</tr>
 
+			<!-- Ist YEAR -->
 			<tr>
 				<th colspan="7">I<sup>st</sup>YEAR</th>
 			</tr>
 			<tr>
-				<th rowspan="2">SEMISTER</th>
+				<th rowspan="2">SEMESTER</th>
 				<th rowspan="2">SUBJECT NAME</th>
 				<th colspan="5">MARKS</th>
 			</tr>
@@ -124,10 +54,9 @@
 				<th>CREDITS</th>
 			</tr>
 
-			<!---1st semister--->
-
+			<!--- 1st Semester --->
 			<tr>
-				<th rowspan="9">1st semister</th>
+				<th rowspan="9">1st semester</th>
 				<th>PROGRAMMING FOR PROBLEM SOLVING</th>
 				<td>32</td>
 				<td>33</td>
@@ -168,7 +97,7 @@
 				<td>2</td>
 			</tr>
 			<tr>
-				<th>PROGRAMMING FOR PROBLE SOLVING LABORATORY</th>
+				<th>PROGRAMMING FOR PROBLEM SOLVING LABORATORY</th>
 				<td>39</td>
 				<td>59</td>
 				<td>98</td>
@@ -186,7 +115,7 @@
 			<tr>
 				<th>ELEMENTS OF COMPUTER SCIENCE & ENGINEERING</th>
 				<td>49</td>
-				<td></td>
+				<td>-</td>
 				<td>49</td>
 				<td>O</td>
 				<td>1</td>
@@ -201,20 +130,12 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>7.60</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>7.60</b></center></td>
 			</tr>
 
-
-
-			<!---2nd semister--->
-
-
-
+			<!--- 2nd Semester --->
 			<tr>
-				<th rowspan="10">2nd semister</th>
+				<th rowspan="10">2nd semester</th>
 				<th>APPLIED PHYSICS LABORATORY</th>
 				<td>33</td>
 				<td>50</td>
@@ -257,7 +178,7 @@
 			<tr>
 				<th>ENVIRONMENTAL SCIENCE</th>
 				<td>76</td>
-				<td></td>
+				<td>-</td>
 				<td>76</td>
 				<td>A</td>
 				<td>0</td>
@@ -271,7 +192,7 @@
 				<td>4</td>
 			</tr>
 			<tr>
-				<th>ELECRONIC BEVICES AND CIRCUITS</th>
+				<th>ELECTRONIC DEVICES AND CIRCUITS</th>
 				<td>38</td>
 				<td>38</td>
 				<td>76</td>
@@ -296,20 +217,17 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>8.43</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>8.43</b></center></td>
 			</tr>
 
-
-			<!---3rd semister--->
-
+			<!-- IInd YEAR -->
 			<tr>
 				<th colspan="7">II<sup>nd</sup>YEAR</th>
 			</tr>
+
+			<!--- 3rd Semester --->
 			<tr>
-				<th rowspan="9">3rd semister</th>
+				<th rowspan="9">3rd semester</th>
 				<th>DATA STRUCTURES LAB</th>
 				<td>30</td>
 				<td>50</td>
@@ -336,13 +254,13 @@
 			<tr>
 				<th>GENDER SENSITIZATION LAB</th>
 				<td>81</td>
-				<td></td>
+				<td>-</td>
 				<td>81</td>
 				<td>A<sup>+</sup></td>
 				<td>0</td>
 			</tr>
 			<tr>
-				<th>COMPUTER ORGANIZATION AND ARCHITECURE</th>
+				<th>COMPUTER ORGANIZATION AND ARCHITECTURE</th>
 				<td>34</td>
 				<td>36</td>
 				<td>70</td>
@@ -383,17 +301,12 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>7.55</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>7.55</b></center></td>
 			</tr>
 
-
-			<!---4th semister--->
-
+			<!--- 4th Semester --->
 			<tr>
-				<th rowspan="10">4th semister</th>
+				<th rowspan="10">4th semester</th>
 				<th>DATABASE MANAGEMENT SYSTEMS LAB</th>
 				<td>36</td>
 				<td>60</td>
@@ -420,7 +333,7 @@
 			<tr>
 				<th>CONSTITUTION OF INDIA</th>
 				<td>77</td>
-				<td></td>
+				<td>-</td>
 				<td>77</td>
 				<td>A</td>
 				<td>0</td>
@@ -428,7 +341,7 @@
 			<tr>
 				<th>REAL-TIME RESEARCH PROJECT</th>
 				<td>45</td>
-				<td></td>
+				<td>-</td>
 				<td>45</td>
 				<td>O</td>
 				<td>2</td>
@@ -475,20 +388,17 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>7.85</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>7.85</b></center></td>
 			</tr>
 
-
-			<!---5th semister--->
-
+			<!-- IIIrd YEAR -->
 			<tr>
 				<th colspan="7">III<sup>rd</sup>YEAR</th>
 			</tr>
+
+			<!--- 5th Semester --->
 			<tr>
-				<th rowspan="10">5th semister</th>
+				<th rowspan="10">5th semester</th>
 				<th>PRINCIPLES OF PROGRAMMING LANGUAGE</th>
 				<td>37</td>
 				<td>40</td>
@@ -531,7 +441,7 @@
 			<tr>
 				<th>INTELLECTUAL PROPERTY RIGHTS</th>
 				<td>79</td>
-				<td></td>
+				<td>-</td>
 				<td>79</td>
 				<td>A</td>
 				<td>0</td>
@@ -570,17 +480,12 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>7.65</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>7.65</b></center></td>
 			</tr>
 
-
-			<!---6th semister--->
-
+			<!--- 6th Semester --->
 			<tr>
-				<th rowspan="9">6th semister</th>
+				<th rowspan="9">6th semester</th>
 				<th>FUNDAMENTALS OF INTERNET OF THINGS</th>
 				<td>36</td>
 				<td>38</td>
@@ -622,7 +527,7 @@
 			</tr>
 			<tr>
 				<th>SKILL DEVELOPMENT COURSE (BIG DATA-SPARK)</th>
-				<td></td>
+				<td>-</td>
 				<td>87</td>
 				<td>87</td>
 				<td>A<sup>+</sup></td>
@@ -654,26 +559,134 @@
 			</tr>
 			<tr>
 				<th colspan="4">SGPA</th>
-				<td colspan="3">
-					<center><b>8.10</b>
-						<center></center>
-				</td>
+				<td colspan="3"><center><b>8.10</b></center></td>
 			</tr>
 
+			<!-- IVth YEAR -->
+			<tr>
+				<th colspan="7">IV<sup>th</sup>YEAR</th>
+			</tr>
 
+			<!--- 7th Semester (4-1) --->
+			<tr>
+				<th rowspan="8">7th semester</th>
+				<th>SOCIAL MEDIA SECURITY</th>
+				<td>37</td>
+				<td>31</td>
+				<td>68</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>SOFTWARE PROCESS & PROJECT MANAGEMENT</th>
+				<td>38</td>
+				<td>43</td>
+				<td>81</td>
+				<td>A<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>CRYPTOGRAPHY AND NETWORK SECURITY</th>
+				<td>40</td>
+				<td>21</td>
+				<td>61</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>COMPILER DESIGN</th>
+				<td>39</td>
+				<td>30</td>
+				<td>69</td>
+				<td>B<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>CLOUD COMPUTING</th>
+				<td>35</td>
+				<td>42</td>
+				<td>77</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>PROJECT STAGE I</th>
+				<td>92</td>
+				<td>-</td>
+				<td>92</td>
+				<td>O</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>CRYPTOGRAPHY AND NETWORK SECURITY LAB</th>
+				<td>33</td>
+				<td>45</td>
+				<td>78</td>
+				<td>A</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th>COMPILER DESIGN LAB</th>
+				<td>32</td>
+				<td>42</td>
+				<td>74</td>
+				<td>A</td>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3"><center><b>8.00</b></center></td>
+			</tr>
+
+			<!--- 8th Semester (4-2) --->
+			<tr>
+				<th rowspan="4">8th semester</th>
+				<th>ENTREPRENEURSHIP DEVELOPMENT</th>
+				<td>38</td>
+				<td>38</td>
+				<td>76</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>ORGANIZATIONAL BEHAVIOUR</th>
+				<td>39</td>
+				<td>31</td>
+				<td>70</td>
+				<td>A</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>HUMAN COMPUTER INTERACTION</th>
+				<td>38</td>
+				<td>50</td>
+				<td>88</td>
+				<td>A<sup>+</sup></td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<th>PROJECT STAGE II INCLUDING SEMINAR</th>
+				<td>39</td>
+				<td>50</td>
+				<td>89</td>
+				<td>A<sup>+</sup></td>
+				<td>10</td>
+			</tr>
+			<tr>
+				<th colspan="4">SGPA</th>
+				<td colspan="3"><center><b>8.70</b></center></td>
+			</tr>
+
+			<!-- SUMMARY ROW -->
 			<tr>
 				<th colspan="2">Backlogs</th>
-				<td colspan="1">
-					<center>0</center>
-				</td>
+				<td colspan="1"><center>0</center></td>
 				<th colspan="3">CGPA</th>
-				<td colspan="1">
-					<center>7.86</center>
-				</td>
+				<td colspan="1"><center>7.98</center></td>
 			</tr>
 
 		</table>
-</center>
+	</center>
 </body>
 
 </html>
